@@ -1,0 +1,9 @@
+Account Code,Account Name,Denumire Cont,Type,Debit,Credit,Net Balance
+1000,Cash and Cash Equivalents,Numerar și echivalente de numerar,asset,500000,0,500000
+3100,Retained Earnings,Profit reportat,equity,0,500000,500000
+4000,Revenue from Sales,Venituri din vânzări,revenue,0,400000,400000
+4100,Other Operating Revenue,Alte venituri operaționale,revenue,0,50000,50000
+6100,Salaries and Wages,Salarii și remunerații,expense,-120000,0,-120000
+6200,Administrative Expenses,Cheltuieli administrative,expense,-25000,0,-25000
+6300,Depreciation Expense,Cheltuieli cu amortizarea,expense,-80000,0,-80000
+6400,Interest Expense,Cheltuieli cu dobânzile,expense,-15000,0,-15000

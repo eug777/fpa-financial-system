@@ -1,0 +1,7 @@
+Type,Category,Account Name,Denumire Cont,Revenue,Expenses,Net
+expense,non_operating_expense,Interest Expense,Cheltuieli cu dobânzile,0,15000,-15000
+expense,operating_expense,Administrative Expenses,Cheltuieli administrative,0,25000,-25000
+expense,operating_expense,Depreciation Expense,Cheltuieli cu amortizarea,0,80000,-80000
+expense,operating_expense,Salaries and Wages,Salarii și remunerații,0,120000,-120000
+revenue,operating_revenue,Other Operating Revenue,Alte venituri operaționale,50000,0,50000
+revenue,operating_revenue,Revenue from Sales,Venituri din vânzări,400000,0,400000
